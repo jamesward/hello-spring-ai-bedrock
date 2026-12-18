@@ -1,7 +1,7 @@
 plugins {
     kotlin("jvm") version "2.5.0"
     kotlin("plugin.spring") version "2.5.0"
-    id("org.springframework.boot") version "4.2.0"
+    id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
     id("com.skillsjars.gradle-plugin") version "0.2.0"
 }
@@ -14,11 +14,11 @@ kotlin {
 }
 
 dependencies {
-    implementation(platform("org.springframework.ai:spring-ai-bom:2.1.0"))
+    implementation(platform("org.springframework.ai:spring-ai-bom:2.1.1"))
     implementation("org.springframework.ai:spring-ai-starter-model-bedrock-converse")
 
     // Agent Skills, extracted with ./gradlew extractSkillsJars
-    skill("com.jamesward:skills:0.0.32")
+    skill("com.jamesward:skills:0.0.33")
 }
 
 skillsjars {
