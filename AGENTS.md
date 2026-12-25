@@ -3,18 +3,20 @@
 Minimal code sample (Kotlin, Spring Boot 4, Spring AI 2) that calls Amazon Bedrock through Spring AI's
 Bedrock Converse starter (`DemoApplication`). Not published.
 
-Follow the `zen-of-projects` Skill (extract it with `./gradlew extractSkillsJars`); this file records
-only project-specific facts and exceptions.
+Follow the `zen-of-projects` Skill; this file records only project-specific facts and exceptions.
 
 ## Skills
 
-`zen-of-projects`, `zen-of-james` (from `com.jamesward:skills`, extracted to `.kiro/skills/`).
+`zen-of-projects`, `zen-of-james`, from the `skills` MCP server. Read the relevant ones before
+working.
 
 ## MCP
 
-`javadocs` (https://www.javadocs.dev/mcp), configured in `.mcp.json` / `.kiro/settings/mcp.json`. Use
-its `get_latest_version` for version lookups and its source/doc tools for API questions. In Claude
-Code these tools are deferred; load them with ToolSearch before use.
+`skills` (https://www.skillsjars.com/mcp) and `javadocs` (https://www.javadocs.dev/mcp), configured
+in `.mcp.json` / `.kiro/settings/mcp.json`. Use `javadocs`' `get_latest_version` for version lookups
+and its source/doc tools for API questions. In Claude Code these tools are deferred; load them with
+ToolSearch before use. `skills` resources are read with `ListMcpResourcesTool` /
+`ReadMcpResourceTool` (also deferred) rather than listed as Skills in scheduled/cloud sessions.
 
 ## Build & test
 
