@@ -12,7 +12,7 @@ working.
 
 ## MCP
 
-`skills` (https://www.skillsjars.com/mcp) and `javadocs` (https://www.javadocs.dev/mcp), configured
+`skills` (https://mcp.jamesward.com/) and `javadocs` (https://www.javadocs.dev/mcp), configured
 in `.mcp.json` / `.kiro/settings/mcp.json`. Use `javadocs`' `get_latest_version` for version lookups
 and its source/doc tools for API questions. In Claude Code these tools are deferred; load them with
 ToolSearch before use. `skills` resources are read with `ListMcpResourcesTool` /
